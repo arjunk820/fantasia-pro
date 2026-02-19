@@ -1,0 +1,20 @@
+[tool.poetry]
+name = "fantasia-pro"
+version = "0.1.0"
+description = "Venue management app for DJ bookings and payments"
+authors = []
+
+[tool.poetry.dependencies]
+python = "^3.11"
+fastapi = "^0.115"
+uvicorn = { version = "^0.34", extras = ["standard"] }
+sqlalchemy = { version = "^2.0", extras = ["asyncio"] }
+asyncpg = "^0.30"
+alembic = "^1.14"
+supabase = "^2.11"
+pydantic-settings = "^2.7"
+python-jose = { version = "^3.3", extras = ["cryptography"] }
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
